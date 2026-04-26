@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0f0f13;
+  --surface: #16161d;
+  --surface2: #1e1e28;
+  --border: #2a2a38;
+  --accent: #7c6aff;
+  --accent2: #4fffb0;
+  --text: #f0effe;
+  --text2: #8b8aa8;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'DM Sans', sans-serif;
+}
+
+@layer components {
+  .card {
+    @apply bg-[#16161d] border border-[#2a2a38] rounded-2xl p-6;
+  }
+  .input {
+    @apply w-full bg-[#0f0f13] border border-[#2a2a38] rounded-xl px-4 py-2.5 text-sm text-[#f0effe] outline-none focus:border-[#7c6aff] transition-colors;
+  }
+  .btn-primary {
+    @apply bg-[#7c6aff] text-white px-5 py-2.5 rounded-xl text-sm font-medium hover:bg-[#6856e8] transition-colors disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .btn-outline {
+    @apply border border-[#2a2a38] text-[#8b8aa8] px-5 py-2.5 rounded-xl text-sm font-medium hover:border-[#7c6aff] hover:text-[#7c6aff] transition-colors;
+  }
+  .label {
+    @apply text-xs text-[#8b8aa8] mb-1.5 block;
+  }
+}
