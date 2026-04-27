@@ -1,6 +1,6 @@
 # ExamAI — Yapay Zeka Destekli Sınav Değerlendirme Sistemi
 
-FastAPI + Next.js + PostgreSQL stack ile geliştirilmiş üniversite sınav değerlendirme platformu.
+FastAPI + Next.js + PostgreSQL stack ile geliştirilmiş sınav değerlendirme platformu.
 
 ---
 
@@ -54,7 +54,7 @@ pip install -r requirements.txt
 
 # .env dosyasını oluştur
 cp .env.example .env
-# .env dosyasını düzenle: DATABASE_URL, SECRET_KEY, ANTHROPIC_API_KEY
+# .env dosyasını düzenle: DATABASE_URL, SECRET_KEY, (ANTHROPIC/GEMINI/OLLAMA)_API_KEY
 ```
 
 **.env dosyası:**
@@ -165,4 +165,4 @@ Uygulama: http://localhost:3000
 ## API Key
 
 GEMINI_API_KEY için https://aistudio.google.com/apikey adresinden ücretsiz anahtar alabilirsiniz.
-Günde 1500 istek, dakikada 15 istek kotası vardır — üniversite kullanımı için yeterli.
+Günde 1500 istek, dakikada 15 istek kotası var.
